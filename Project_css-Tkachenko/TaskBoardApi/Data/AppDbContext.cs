@@ -1,5 +1,4 @@
 using Microsoft.EntityFrameworkCore;
-using TaskBoardApi.Data;
 using TaskBoardApi.Models;
 
 namespace TaskBoardApi.Data;
